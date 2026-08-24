@@ -1,0 +1,1135 @@
+/* =====================================================
+   CONFIGURAÇÕES
+===================================================== */
+
+* {
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+
+:root {
+
+    --azul: #0757b8;
+
+    --azul-escuro: #063b7c;
+
+    --azul-claro: #edf6ff;
+
+    --borda: #dbe8f5;
+
+    --preto: #111820;
+
+    --cinza: #687686;
+
+    --branco: #ffffff;
+
+    --vermelho: #d62828;
+
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    color: var(--preto);
+
+    background: white;
+
+}
+
+
+/* =====================================================
+   CABEÇALHO
+===================================================== */
+
+header {
+
+    width: 100%;
+
+    height: 72px;
+
+    padding:
+        0 7%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: white;
+
+    border-bottom:
+        1px solid var(--borda);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+}
+
+
+.logo {
+
+    color: var(--azul);
+
+    font-size: 22px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+}
+
+
+.logo small {
+
+    display: block;
+
+    color: var(--preto);
+
+    font-size: 7px;
+
+    letter-spacing: 4px;
+
+    margin-top: 3px;
+
+}
+
+
+nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+
+nav a {
+
+    color: var(--preto);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+}
+
+
+nav a:hover {
+
+    color: var(--azul);
+
+}
+
+
+nav button {
+
+    border: none;
+
+    background: var(--azul);
+
+    color: white;
+
+    padding:
+        10px 15px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+}
+
+
+nav button:hover {
+
+    background:
+        var(--azul-escuro);
+
+}
+
+
+/* =====================================================
+   APRESENTAÇÃO
+===================================================== */
+
+.apresentacao {
+
+    min-height: 560px;
+
+    padding:
+        90px 10%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 70px;
+
+    /*
+       Azul forte no início,
+       passando suavemente pelo azul claro
+       até chegar ao branco.
+    */
+
+    background:
+
+        linear-gradient(
+            115deg,
+            #0757b8 0%,
+            #287acb 28%,
+            #8fc5ed 55%,
+            #dceefd 75%,
+            #ffffff 100%
+        );
+
+}
+
+
+/* =====================================================
+   TEXTO DA APRESENTAÇÃO
+===================================================== */
+
+.apresentacao-texto {
+
+    max-width: 680px;
+
+}
+
+
+.mini-titulo {
+
+    color: white;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.apresentacao h1 {
+
+    color: white;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(
+            43px,
+            6vw,
+            70px
+        );
+
+    line-height: 1.04;
+
+    letter-spacing: -2px;
+
+    margin-bottom: 27px;
+
+}
+
+
+.descricao {
+
+    max-width: 580px;
+
+    color:
+        rgba(255,255,255,.92);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* =====================================================
+   BOTÃO DA APRESENTAÇÃO
+===================================================== */
+
+.botao-catalogo {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding:
+        13px 22px;
+
+    background: white;
+
+    color: var(--azul);
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    transition: .2s;
+
+}
+
+
+.botao-catalogo:hover {
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(0,0,0,.12);
+
+}
+
+
+/* =====================================================
+   DETALHES DA APRESENTAÇÃO
+===================================================== */
+
+.apresentacao-detalhe {
+
+    min-width: 190px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    color: var(--azul);
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+}
+
+
+.apresentacao-detalhe .linha {
+
+    width: 45px;
+
+    height: 2px;
+
+    background: var(--azul);
+
+    margin-bottom: 5px;
+
+}
+
+
+/* =====================================================
+   CATÁLOGO
+===================================================== */
+
+.catalogo {
+
+    padding:
+        80px 7%;
+
+    background: white;
+
+}
+
+
+.titulo {
+
+    margin-bottom: 35px;
+
+}
+
+
+.titulo p {
+
+    color: var(--azul);
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.titulo h2 {
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.titulo span {
+
+    color: var(--cinza);
+
+    font-size: 14px;
+
+}
+
+
+/* =====================================================
+   PRODUTOS PÚBLICOS
+===================================================== */
+
+.produtos {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(
+                250px,
+                1fr
+            )
+        );
+
+    gap: 24px;
+
+}
+
+
+.produto {
+
+    overflow: hidden;
+
+    border:
+        1px solid var(--borda);
+
+    border-radius: 10px;
+
+    background: white;
+
+    transition: .2s;
+
+}
+
+
+.produto:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,50,100,.08);
+
+}
+
+
+.produto img {
+
+    width: 100%;
+
+    height: 240px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.produto-info {
+
+    padding: 18px;
+
+}
+
+
+.produto-info h3 {
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 21px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* =====================================================
+   TENHO INTERESSE
+===================================================== */
+
+.interesse {
+
+    width: 100%;
+
+    border: none;
+
+    border-radius: 6px;
+
+    padding: 12px;
+
+    background:
+        var(--azul);
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .2s;
+
+}
+
+
+.interesse:hover {
+
+    background:
+        var(--azul-escuro);
+
+}
+
+
+/* =====================================================
+   JANELAS
+===================================================== */
+
+.janela {
+
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 999;
+
+    background:
+        rgba(0,20,45,.75);
+
+    padding: 20px;
+
+    overflow-y: auto;
+
+}
+
+
+.janela.aberta {
+
+    display: block;
+
+}
+
+
+/* =====================================================
+   LOGIN
+===================================================== */
+
+.login {
+
+    width: 100%;
+
+    max-width: 380px;
+
+    margin:
+        100px auto;
+
+    background: white;
+
+    border-radius: 10px;
+
+    padding: 30px;
+
+    position: relative;
+
+}
+
+
+.login h2 {
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 28px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.login p {
+
+    color: var(--cinza);
+
+    font-size: 14px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.login input {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border:
+        1px solid var(--borda);
+
+    border-radius: 6px;
+
+    outline: none;
+
+    margin-bottom: 10px;
+
+}
+
+
+.entrar {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background:
+        var(--azul);
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+
+.fechar {
+
+    position: absolute;
+
+    top: 10px;
+
+    right: 15px;
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+}
+
+
+#erro {
+
+    color:
+        var(--vermelho);
+
+    font-size: 13px;
+
+    margin-top: 12px;
+
+}
+
+
+/* =====================================================
+   PAINEL
+===================================================== */
+
+.painel {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin:
+        20px auto;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 10px;
+
+}
+
+
+/* =====================================================
+   TOPO DO PAINEL
+===================================================== */
+
+.painel-topo {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding-bottom: 20px;
+
+    border-bottom:
+        1px solid var(--borda);
+
+    margin-bottom: 20px;
+
+}
+
+
+.painel-topo p {
+
+    color: var(--azul);
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    font-weight: bold;
+
+}
+
+
+.painel-topo h2 {
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 30px;
+
+    margin-top: 5px;
+
+}
+
+
+.sair {
+
+    border: none;
+
+    background: var(--preto);
+
+    color: white;
+
+    padding:
+        10px 18px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+
+.sair:hover {
+
+    background:
+        var(--vermelho);
+
+}
+
+
+/* =====================================================
+   ADICIONAR
+===================================================== */
+
+.adicionar {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    background:
+        var(--azul-claro);
+
+    border-radius: 8px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.adicionar strong {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+}
+
+
+.adicionar span {
+
+    color: var(--cinza);
+
+    font-size: 13px;
+
+}
+
+
+.adicionar button {
+
+    border: none;
+
+    background:
+        var(--azul);
+
+    color: white;
+
+    padding:
+        11px 18px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+}
+
+
+/* =====================================================
+   PRODUTOS ADMIN
+===================================================== */
+
+.produtos-admin {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(
+                280px,
+                1fr
+            )
+        );
+
+    gap: 20px;
+
+}
+
+
+.admin-produto {
+
+    border:
+        1px solid var(--borda);
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    background: white;
+
+}
+
+
+.admin-produto img {
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.admin-info {
+
+    padding: 16px;
+
+}
+
+
+.admin-info h3 {
+
+    font-size: 18px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.admin-info label {
+
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+
+}
+
+
+.admin-info input[type="text"] {
+
+    width: 100%;
+
+    padding: 11px;
+
+    border:
+        1px solid var(--borda);
+
+    border-radius: 6px;
+
+    outline: none;
+
+    margin-bottom: 12px;
+
+}
+
+
+.admin-info input[type="file"] {
+
+    width: 100%;
+
+    font-size: 12px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.salvar {
+
+    width: 100%;
+
+    padding: 11px;
+
+    border: none;
+
+    background:
+        var(--azul);
+
+    color: white;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+}
+
+
+.excluir {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-top: 7px;
+
+    border:
+        1px solid #f0caca;
+
+    background: white;
+
+    color:
+        var(--vermelho);
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+
+/* =====================================================
+   CONTADOR
+===================================================== */
+
+.contador {
+
+    text-align: center;
+
+    color: var(--cinza);
+
+    font-size: 12px;
+
+    margin-top: 25px;
+
+}
+
+
+.contador span {
+
+    color:
+        var(--azul);
+
+    font-weight: bold;
+
+}
+
+
+/* =====================================================
+   CELULAR
+===================================================== */
+
+@media (max-width: 700px) {
+
+    header {
+
+        height: auto;
+
+        padding:
+            16px 5%;
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+
+    nav {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+
+    .apresentacao {
+
+        min-height: auto;
+
+        padding:
+            70px 7%;
+
+        display: block;
+
+        background:
+
+            linear-gradient(
+                160deg,
+                #0757b8 0%,
+                #3989d1 35%,
+                #cce7fa 75%,
+                #ffffff 100%
+            );
+
+    }
+
+
+    .apresentacao h1 {
+
+        font-size: 45px;
+
+        letter-spacing: -1px;
+
+    }
+
+
+    .apresentacao-detalhe {
+
+        margin-top: 50px;
+
+        gap: 14px;
+
+    }
+
+
+    .catalogo {
+
+        padding:
+            60px 6%;
+
+    }
+
+
+    .adicionar {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    .adicionar button {
+
+        width: 100%;
+
+    }
+
+
+    .painel {
+
+        padding:
+            18px 12px;
+
+    }
+
+}

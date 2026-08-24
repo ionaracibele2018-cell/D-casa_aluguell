@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>D'Casa Aluguel</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         CABEÇALHO
+    ========================== -->
+
+    <header>
+
+        <div class="logo">
+            D'CASA
+            <small>ALUGUEL</small>
+        </div>
+
+        <nav>
+
+            <a href="#catalogo">
+                Catálogo
+            </a>
+
+            <button
+                type="button"
+                onclick="abrirCabine()">
+
+                Cabine do dono
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             APRESENTAÇÃO
+        ========================== -->
+
+        <section class="apresentacao">
+
+            <div class="apresentacao-texto">
+
+                <p class="mini-titulo">
+                    D'CASA ALUGUEL
+                </p>
+
+                <h1>
+                    Tudo para deixar
+                    seu evento <span>especial</span>.
+                </h1>
+
+                <p class="descricao">
+
+                    Trabalhamos com aluguel de
+                    produtos para eventos,
+                    oferecendo praticidade,
+                    qualidade e cuidado em cada
+                    detalhe.
+
+                </p>
+
+                <p class="descricao">
+
+                    Encontre no nosso catálogo
+                    opções para deixar sua
+                    comemoração ainda mais bonita
+                    e organizada.
+
+                </p>
+
+                <a
+                    href="#catalogo"
+                    class="botao-catalogo">
+
+                    Ver catálogo
+
+                </a>
+
+            </div>
+
+
+            <div class="apresentacao-detalhe">
+
+                <div class="linha"></div>
+
+                <span>
+                    PROFISSIONALIDADE
+                </span>
+
+                <span>
+                    PERFECCIONISMO
+                </span>
+
+                <span>
+                    ELEGÂNCIA
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CATÁLOGO
+        ========================== -->
+
+        <section
+            id="catalogo"
+            class="catalogo">
+
+            <div class="titulo">
+
+                <p>
+                    D'CASA ALUGUEL
+                </p>
+
+                <h2>
+                    Nosso catálogo
+                </h2>
+
+                <span>
+                    Confira as opções disponíveis
+                    no nosso catálogo.
+                </span>
+
+            </div>
+
+
+            <div
+                id="catalogoProdutos"
+                class="produtos">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         LOGIN DA CABINE
+    ========================== -->
+
+    <div
+        id="login"
+        class="janela">
+
+        <div class="login">
+
+            <button
+                type="button"
+                class="fechar"
+                onclick="fecharCabine()">
+
+                ×
+
+            </button>
+
+            <h2>
+                Cabine do dono
+            </h2>
+
+            <p>
+                Digite a senha para continuar.
+            </p>
+
+            <input
+                id="senha"
+                type="password"
+                placeholder="Senha">
+
+            <button
+                type="button"
+                class="entrar"
+                onclick="entrar()">
+
+                Entrar
+
+            </button>
+
+            <div id="erro"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         CABINE DO DONO
+    ========================== -->
+
+    <div
+        id="cabine"
+        class="janela">
+
+        <div class="painel">
+
+            <div class="painel-topo">
+
+                <div>
+
+                    <p>
+                        ADMINISTRAÇÃO
+                    </p>
+
+                    <h2>
+                        Produtos
+                    </h2>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="sair"
+                    onclick="sair()">
+
+                    Sair
+
+                </button>
+
+            </div>
+
+
+            <!-- ADICIONAR -->
+
+            <div class="adicionar">
+
+                <div>
+
+                    <strong>
+                        Novo produto
+                    </strong>
+
+                    <span>
+                        Adicione um produto ao catálogo.
+                    </span>
+
+                </div>
+
+                <button
+                    type="button"
+                    onclick="novoProduto()">
+
+                    + Adicionar
+
+                </button>
+
+            </div>
+
+
+            <!-- PRODUTOS -->
+
+            <div
+                id="produtosCabine"
+                class="produtos-admin">
+
+            </div>
+
+
+            <p class="contador">
+
+                <span id="quantidade">
+                    0
+                </span>
+
+                / 300 produtos
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
